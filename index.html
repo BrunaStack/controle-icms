@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle de informação</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header id="header">
+    <div id="logo">
+      <h1>BRUNA DEV</h1>
+    </div>
+    <div id="menu">
+      <ul>
+        <li><a href="/">Início</a></li>
+        <li><a href="/historico.html">Histórico</a></li>
+      </ul>
+    </div>
+  </header>
+  <main id="main">
+    <form id="inputs">
+      <div id="nota-fiscal">
+        <h2>Nota Físcal:</h2>
+        <input type="number" name="nf" id="nf" required>
+      </div>
+      <div id="data-entrada">
+        <h2>Data de Entrada:</h2>
+        <input type="date" name="data" id="data" required>
+      </div>
+      <div id="atualizacao">
+        <h2>Cliente:</h2>
+        <input type="text" name="cliente" id="cliente">
+      </div>
+      <div id="enviado-confirmar">
+        <h2>Enviado:</h2>
+        <select name="sim-nao" id="sim-nao">
+          <option value="Sim">Sim</option>
+          <option value="Não">Não</option>
+        </select>
+      </div>
+      <button id="send-btn" type="submit">Enviar</button>
+    </form>
+    <div id="tabela">
+      <table>
+        <thead>
+          <tr>
+            <th>Nota Fiscal</th>
+            <th>Data de Entrada</th>
+            <th>Enviado</th>
+            <th>Cliente</th>
+            <th>Status</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-corpo">
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+
+</html>
